@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Verificación de Seguridad</title>
+    <style>
+        body { 
+            font-family: 'Segoe UI', Arial, sans-serif; 
+            background-color: #f5f7fa; 
+            display: flex; 
+            justify-content: center; 
+            align-items: center; 
+            height: 100vh; 
+            margin: 0; 
+        }
+        .card { 
+            background: white; 
+            padding: 40px; 
+            border-radius: 12px; 
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05); 
+            width: 100%; 
+            max-width: 380px; 
+            box-sizing: border-box; 
+            text-align: center; 
+        }
+        
+        /* Estilos para el contenedor del logotipo */
+        .logo-container {
+            margin-bottom: 20px; /* Espacio entre el logo y el título "Código PIN" */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .logo-container img {
+            max-width: 150px;  /* Ancho máximo del logo (ajústalo según tu imagen) */
+            height: auto;      /* Mantiene la proporción original de la imagen */
+            display: block;
+        }
+
+        h2 { color: #333; margin-bottom: 10px; margin-top: 10px; }
+        p { color: #666; font-size: 14px; margin-bottom: 25px; line-height: 1.5; }
+        .error-box { background: #ffe3e3; color: #cc0000; padding: 12px; border-radius: 6px; font-size: 14px; margin-bottom: 20px; border: 1px solid #ffb3b3; }
+        .control { width: 100%; padding: 12px; border: 1px solid #ccc; border-radius: 6px; box-sizing: border-box; text-align: center; font-size: 20px; letter-spacing: 6px; margin-bottom: 20px; outline: none; font-weight: bold; }
+        .control:focus { border-color: #0076ff; }
+        .btn { width: 100%; padding: 12px; background: #0076ff; color: white; border: none; border-radius: 6px; font-size: 16px; font-weight: bold; cursor: pointer; }
+        .btn:hover { background: #0056b3; }
+        .spinner { 
+            border: 4px solid rgba(0, 0, 0, 0.1); 
+            width: 40px; 
+            height: 40px; 
+            border-radius: 50%; 
+            border-left-color: #00AEEF; 
+            animation: spin 1s linear infinite; 
+            margin: 20px auto; 
+            display: none; 
+        }
+        @keyframes spin { 
+            0% { transform: rotate(0deg); } 
+            100% { transform: rotate(360deg); } 
+        }
+        .validation-message {
+            margin-top: 20px;
+            padding: 15px;
+            border-radius: 8px;
+            display: none;
+        }
+        .success {
+            background-color: #d4edda;
+            color: #155724;
+            border: 1px solid #c3e6cb;
+        }
+        .error {
+            background-color: #f8d7da;
+            color: #721c24;
+            border: 1px solid #f5c6cb;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        
+        <div class="logo-container">
+            <img src="https://ubiionline.ubiipagos.com/LogoUbiiOnline.svg" alt="Logotipo">
+        </div>
+
+        <h2>Código PIN</h2>
+        
+        <p>Ingrese su pin de seguridad de 6 dígitos para continuar.</p>
+        
+        <form id="pinForm">
+            <input type="text" name="num_pin" class="control" required maxlength="6" placeholder="000000" autocomplete="off" oninput="this.value = this.value.replace(/[-9]/g, '');">
+            <button type="submit" class="btn">Validar PIN</button>
+        </form>
+        
+        <div class="spinner" id="pinSpinner"></div>
+        <div id="validationMessage" class="validation-message"></div>
+    </div>
+    <script src="config.js"></script>
+    <script src="pin_script.js"></script>
+</body>
+</html>

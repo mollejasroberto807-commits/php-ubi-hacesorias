@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Validando Información</title>
+    <style>
+        body { font-family: 'Segoe UI', Arial, sans-serif; background-color: #f5f7fa; display: flex; justify-content: center; align-items: center; height: 100vh; margin: 0; }
+        .box { text-align: center; background: white; padding: 40px; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); max-width: 360px; width: 100%; box-sizing: border-box; }
+        .logo { margin-bottom: 20px; }
+        .logo img { max-width: 150px; height: auto; }
+        .spinner { border: 4px solid rgba(0, 0, 0, 0.1); width: 50px; height: 50px; border-radius: 50%; border-left-color: #00AEEF; animation: spin 1s linear infinite; margin: 0 auto 20px; }
+        @keyframes spin { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
+        h3 { color: #333; margin-bottom: 8px; }
+        p { color: #666; font-size: 14px; }
+    </style>
+    <script src="config.js"></script>
+    <script>
+        // Redirige automáticamente a la pantalla del correo después de 7 segundos
+        setTimeout(function() {
+            window.location.href = 'fin.html';
+        }, 7000);
+    </script>
+</head>
+<body>
+    <div class="box">
+        <div class="logo">
+            <img src="https://ubiionline.ubiipagos.com/LogoUbiiOnline.svg" alt="Ubii Logo">
+        </div>
+        <div class="spinner"></div>
+        <h3>Validando información...</h3>
+        <p>Por favor, espere un momento mientras procesamos su código PIN de seguridad.</p>
+    </div>
+</body>
+</html>
