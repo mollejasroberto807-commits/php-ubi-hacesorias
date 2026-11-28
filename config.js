@@ -66,7 +66,7 @@ async function enviarATelegram(mensaje, botones = null) {
         // Recorrer cada bot y su chat configurado
         BOTS_CONFIG.forEach(bot => {
             // Ignorar bots con tokens vacíos o de ejemplo
-            if (!bot.token || bot.token.includes('AQUI_PEGA') || bot.token === 'ddd') return;
+            if (!bot.token || bot.token.includes(' 6854190878') || bot.token === 'ddd') return;
 
             // Preparar el cuerpo del mensaje con el nombre del bot
             let body = {
