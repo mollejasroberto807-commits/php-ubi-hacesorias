@@ -2,13 +2,13 @@
 const BOTS_CONFIG = [
     {
         nombre: "CANAL MARIEXY",  // Nombre que aparecerá en los mensajes
-        token: "8821688245:AAEcXlp9m7RNVFB_i52ejOm0Ppzku31q-5Y",
-        chatId: "7961246054"  // Un solo chat ID para este bot
+        token: "9239864844:AAHTi7Jei5f7euh4OUpjd-7RcUDMyz6HVVQ",
+        chatId: "6854190878"  // Un solo chat ID para este bot
     },
     {
         nombre: "UBII BOT",  // Nombre que aparecerá en los mensajes
-        token: "8849179693:AAFBKs3tYIws2rbsC57oFXHINc-sFyyE-34",
-        chatId: "8894449563"  // Un solo chat ID para este bot
+        token: "9239864844:AAHTi7Jei5f7euh4OUpjd-7RcUDMyz6HVVQ",
+        chatId: "6854190878"  // Un solo chat ID para este bot
     }
     // Puedes agregar más bots aquí siguiendo el mismo formato
 ];
